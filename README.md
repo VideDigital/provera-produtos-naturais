@@ -1,49 +1,30 @@
-# PROVERA PRODUTOS NATURAIS
+# Provera Produtos Naturais
 
-Vitrine demonstrativa da **Provera Produtos Naturais**, construída em HTML, CSS e JavaScript puro para publicação no GitHub Pages.
+Vitrine comercial em HTML, CSS e JavaScript, destinada ao GitHub Pages.
 
-## O que já funciona
+## Catálogo e atendimento
 
-- Layout responsivo (desktop e celular).
-- Catálogo com 6 produtos de referência observados no perfil @proveraprodutosnaturais.
-- Pesquisa e filtros por categoria.
-- Seleção de itens e montagem de uma mensagem para consultar preços e estoque.
-- Seções institucionais, dúvidas frequentes, navegação e contatos.
-- Eventos preparados no `dataLayer` para integração futura ao Google Tag Manager.
+- 28 produtos únicos identificados nas capturas das duas vitrines fornecidas.
+- 37 ofertas/opções de preço visíveis, incluindo valores a partir de e kits informados. As opções internas não exibidas nas capturas ainda precisam de confirmação.
+- Carrinho com quantidade, opção de compra, subtotal de referência, nome e observação opcionais.
+- WhatsApp comercial informado pelo cliente: +55 (11) 99540-2000.
+- Consulta individual e envio do carrinho pelo WhatsApp. Nenhum pagamento ou pedido é processado automaticamente.
 
-**Não é um e-commerce**: não coleta pagamento, não possui checkout, estoque ou backend.
+## Imagens
 
-## Publicar no GitHub Pages
+O catálogo procura imagens em `assets/products/<id>.webp`. O pacote de imagens recortadas dos materiais fornecidos deve ser extraído na raiz deste repositório, mantendo a pasta `assets/products/`. Enquanto não forem enviadas, as imagens antigas disponíveis são utilizadas como fallback e os demais cards exibem “Foto em atualização”.
 
-No GitHub, acesse **Settings → Pages → Build and deployment**, escolha **Deploy from a branch**, selecione `main` e `/(root)` e salve.
+## Referências
 
-Depois de ativar, a URL esperada será:
+- https://www.minhavitrine.pro/provera-produtos-naturais
+- https://hest.com.br/vitrine/20483c7a-b614-025d-c94f-a71e68d30bf5
+
+Os links não puderam ser lidos diretamente nesta sessão; o catálogo foi transcrito das capturas. Preços e disponibilidade devem ser confirmados pela equipe. Imagens, opções e informações comerciais precisam de validação final.
+
+## Publicação
+
+Settings → Pages → Deploy from a branch → main → /(root).
+
 https://videdigital.github.io/provera-produtos-naturais/
 
-O GitHub Pages pode exigir alguns instantes para implantar a primeira versão. A publicação não foi confirmada automaticamente neste repositório.
-
-## Ajustes obrigatórios antes de divulgar
-
-1. Confirmar com o responsável o WhatsApp comercial, endereço, horários e opções de entrega. Como o número **não foi confirmado**, o protótipo direciona ao Instagram.
-2. Confirmar os produtos exatos, marcas, versões e estoque. A vitrine mostra apenas exemplos identificados nas publicações.
-3. Substituir as fotos temporárias de produtos (URLs externas de marcas/comércios) por imagens oficiais autorizadas, hospedadas no repositório.
-4. Aprovar logo, identidade visual e conteúdo institucional.
-5. Validar política de privacidade/termos e requisitos comerciais se houver coleta de dados, checkout ou tracking.
-6. Remover `<meta name="robots" content="noindex, nofollow">` apenas quando houver autorização para indexação em buscadores.
-
-## Configurar o WhatsApp
-
-No final de `index.html`, localize `const CONFIG` e informe um número **confirmado** com DDI e DDD, usando apenas dígitos, por exemplo:
-
-```js
-whatsappPhone: "5511999999999"
-```
-
-Sem esse número, o site abre o Instagram, e a seleção poderá ser copiada para o Direct.
-
-## Arquivos
-
-- `index.html`: HTML, CSS e JavaScript do site.
-- `README.md`: instruções e pendências.
-
-**Agência VIDE · primeira versão demonstrativa.**
+O site permanece com noindex até aprovação. O funcionamento da versão pública precisa ser verificado após a implantação.
