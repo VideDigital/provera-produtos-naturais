@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183b30">
+  <meta name="description" content="Conheça a seleção de produtos naturais, suplementos, vitaminas e cuidados pessoais da Provera Produtos Naturais. Escolha seus produtos e fale com a equipe.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Provera Produtos Naturais | Bem-estar em cada escolha">
+  <meta property="og:description" content="Encontre produtos para diferentes momentos da sua rotina e solicite atendimento personalizado.">
+  <title>Provera Produtos Naturais | Bem-estar em cada escolha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23183b30'/%3E%3Cpath d='M20 44V20h13c15 0 16 19 1 19H20' fill='none' stroke='%23e9c455' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <style>
+    :root { --pine:#193a30; --deep:#12291f; --moss:#5c7360; --ink:#24342b; --muted:#718077; --cream:#fbfaf5; --sand:#f2f1e9; --paper:#fff; --gold:#e9c455; --line:#e4e9df; --shadow:0 15px 46px rgba(27,50,33,.08); --r:22px }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:92px}
+    body{margin:0;color:var(--ink);background:var(--cream);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}
+    body.locked{overflow:hidden}
+    a{color:inherit;text-decoration:none}
+    button,input,textarea{font:inherit}
+    button{cursor:pointer}
+    img{max-width:100%;display:block}
+    .container{max-width:1216px;margin:0 auto;padding-left:24px;padding-right:24px}
+    .eyebrow{font-size:11px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase;color:#69846e}
+    .topbar{background:var(--deep);color:#ecf0e7;font-size:11px;text-align:center;letter-spacing:.2px;padding:10px 20px}
+    .topbar span{color:var(--gold);font-weight:800}
+    .header{position:sticky;top:0;z-index:45;background:rgba(251,250,245,.94);border-bottom:1px solid rgba(25,58,48,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+    .nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .brand{display:inline-flex;align-items:center;gap:10px;flex:0 0 auto}
+    .brand-mark{width:39px;height:39px;border-radius:13px;background:var(--pine);display:grid;place-items:center;position:relative;overflow:hidden;color:var(--gold);font-size:24px;font-weight:800;line-height:1}
+    .brand-mark::after{content:"";position:absolute;width:16px;height:16px;background:var(--gold);border-radius:100% 0;right:-5px;top:-5px;transform:rotate(23deg)}
+    .brand-name{font-family:Manrope,sans-serif;font-size:18px;font-weight:800;letter-spacing:-1px;color:var(--pine);line-height:1}
+    .brand-name small{display:block;margin-top:5px;color:#65806b;font:800 8.5px "DM Sans",sans-serif;letter-spacing:2.4px;text-transform:uppercase}
+    .navlinks{display:flex;align-items:center;gap:32px;margin-left:auto}
+    .navlinks a{font-weight:700;font-size:12px;color:#516057;transition:color .2s}
+    .navlinks a:hover,.navlinks a:focus-visible{color:var(--pine)}
+    .nav-actions{display:flex;align-items:center;gap:10px}
+    .btn{min-height:47px;padding:0 22px;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid transparent;border-radius:11px;font-size:12px;font-weight:800;white-space:nowrap;transition:transform .2s,box-shadow .2s,background .2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(25,58,48,.12)}
+    .btn:focus-visible,.icon-btn:focus-visible,.filter:focus-visible,.card-action:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    .btn.primary{color:white;background:var(--pine)}
+    .btn.primary:hover{background:#254f3f}
+    .btn.gold{background:var(--gold);color:var(--deep)}
+    .btn.outline{color:var(--pine);border-color:#d3ded3;background:transparent}
+    .btn.ghost{background:#f1f4ed;color:var(--pine)}
+    .icon-btn{border:1px solid #dfe5db;width:45px;height:45px;border-radius:12px;display:grid;place-items:center;background:white;color:var(--pine);position:relative}
+    .icon-btn svg,.btn svg,.section-arrow svg,.detail-close svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .count{position:absolute;top:-6px;right:-6px;background:var(--gold);color:var(--pine);width:19px;height:19px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:800;border:2px solid var(--cream);opacity:0;transform:scale(.7);transition:.2s}
+    .count.active{opacity:1;transform:scale(1)}
+    .mobile-menu-btn{display:none}
+    .hero{padding:64px 0 80px;overflow:hidden}
+    .hero-layout{display:grid;grid-template-columns:1fr 1.06fr;align-items:center;gap:56px}
+    .hero-copy{padding:35px 0 40px}
+    .hero-tag{display:inline-flex;align-items:center;gap:9px;padding:10px 14px;background:#eaf0e8;color:var(--pine);border-radius:100px;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+    .hero-tag .dot{width:7px;height:7px;background:#9db87b;border-radius:50%}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{font-family:Manrope,sans-serif}
+    .hero h1{margin:25px 0 22px;font-size:clamp(47px,5.3vw,73px);line-height:1.105;letter-spacing:-4.5px;font-weight:800;color:var(--pine);max-width:660px}
+    .hero h1 em{font-style:normal;color:#a0aa72}
+    .hero p{font-size:15px;line-height:1.95;color:#64736a;max-width:485px}
+    .hero-buttons{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:31px}
+    .hero-foot{margin-top:39px;display:flex;align-items:center;gap:18px}
+    .hero-foot-line{height:1px;width:44px;background:#aebcab}
+    .hero-foot p{margin:0;font-size:10px;line-height:1.5;color:#7f8c82;letter-spacing:.2px}
+    .hero-art{height:542px;border-radius:32px;background:#e6ebde;position:relative;overflow:hidden;isolation:isolate}
+    .hero-art::before{content:"";position:absolute;width:640px;height:640px;border:1px solid rgba(255,255,255,.67);border-radius:50%;top:-221px;right:-266px}
+    .hero-art::after{content:"";position:absolute;width:480px;height:480px;background:#d7e0cd;border-radius:50%;bottom:-320px;left:-120px;z-index:-1}
+    .decor-small{position:absolute;top:30px;right:31px;font-size:10px;font-weight:800;color:var(--pine);letter-spacing:2px;text-transform:uppercase}
+    .art-title{position:absolute;top:48px;left:35px;font-size:46px;line-height:1.03;letter-spacing:-2.7px;font-family:Manrope,sans-serif;font-weight:800;color:#284636;z-index:4}
+    .art-title i{color:#97ab87;font-style:normal}
+    .art-title .star{display:inline-block;color:#f6eabe;font-size:28px;vertical-align:top;padding:3px 0 0 10px}
+    .art-card{position:absolute;box-shadow:0 19px 44px rgba(24,50,32,.14);overflow:hidden;border:7px solid rgba(255,255,255,.64)}
+    .art-card img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+    .art-a{width:48%;height:51%;background:#fffef9;border-radius:22px;top:43%;left:7%;transform:rotate(-8deg);z-index:2}
+    .art-b{width:47%;height:49%;background:#fff6f6;border-radius:22px;top:30%;right:4%;transform:rotate(8deg);z-index:1}
+    .art-stamp{position:absolute;bottom:27px;right:22px;z-index:5;width:107px;height:107px;background:var(--gold);border:1px solid #f7df89;border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--pine);font-weight:800;font-size:12px;line-height:1.3;transform:rotate(12deg)}
+    .art-stamp::before{content:"✳";display:block;position:absolute;top:12px;font-size:17px}
+    .art-stamp span{padding-top:15px}
+    .art-leaf{position:absolute;bottom:-19px;left:0;opacity:.23;font-size:120px;color:#456853;transform:rotate(25deg);pointer-events:none}
+    .steps-strip{padding:20px 0 24px;background:#fff;border-top:1px solid #f0f1e9;border-bottom:1px solid #eeefe8}
+    .steps-inner{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .strip-item{display:flex;align-items:center;gap:14px;padding:10px 14px}
+    .strip-icon{width:41px;height:41px;flex:0 0 41px;display:grid;place-items:center;border-radius:12px;background:#eef3ec;color:var(--pine);font-size:21px}
+    .strip-item b{font-size:12px;display:block;color:#2c4335;margin-bottom:4px}
+    .strip-item span{font-size:11px;color:#829086;line-height:1.5}
+    .section{padding:103px 0}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:26px;margin-bottom:35px}
+    .section-head h2,.about h2,.how h2,.contact h2{font-size:clamp(31px,4vw,47px);line-height:1.18;letter-spacing:-2.4px;color:var(--pine);margin:13px 0 0}
+    .section-head p{font-size:13px;line-height:1.8;color:#76837a;max-width:335px;margin:0}
+    .catalog-tools{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+    .filters{display:flex;gap:8px;flex-wrap:wrap}
+    .filter{padding:11px 17px;border:1px solid #e3e9df;background:#fff;color:#748277;border-radius:40px;font-size:11px;font-weight:800;transition:.2s}
+    .filter:hover{border-color:#b1c5ad}
+    .filter[aria-pressed="true"]{background:var(--pine);border-color:var(--pine);color:white}
+    .search{width:220px;min-height:39px;padding:0 12px;display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:11px}
+    .search svg{width:15px;fill:none;stroke:#9baa9c;stroke-width:2}
+    .search input{width:100%;border:0;outline:0;background:transparent;color:var(--pine);font-size:12px}
+    .product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px}
+    .product{background:#fff;border:1px solid #e6ebe2;border-radius:18px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+    .product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .product-image{height:286px;padding:29px 34px;display:flex;align-items:center;justify-content:center;position:relative;background:var(--tone,#f1f3ed);overflow:hidden}
+    .product-image::before{content:"";position:absolute;width:330px;height:330px;border:1px solid rgba(25,58,48,.08);border-radius:50%;right:-175px;bottom:-220px}
+    .product-image img{position:relative;max-height:100%;max-width:88%;width:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .3s;filter:drop-shadow(0 13px 9px rgba(23,43,26,.07))}
+    .product:hover .product-image img{transform:scale(1.065)}
+    .product-badge{position:absolute;top:16px;left:16px;background:rgba(255,255,255,.83);color:#506a56;border-radius:50px;padding:7px 11px;font-size:10px;font-weight:800;z-index:2;backdrop-filter:blur(9px)}
+    .product-body{padding:22px 22px 21px}
+    .product-brand{font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#91a093;margin:0 0 7px}
+    .product-body h3{font-size:18px;letter-spacing:-.65px;font-weight:800;margin-bottom:8px;color:#223d2f}
+    .product-description{font-size:12px;color:#859187;line-height:1.7;min-height:42px;margin-bottom:17px}
+    .product-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid #eff1eb;padding-top:16px}
+    .price-label{font-size:11px;color:#6f8372;font-weight:700}
+    .card-action{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:9px;background:var(--pine);color:#fff;padding:10px 14px;font-size:11px;font-weight:800;transition:.2s;white-space:nowrap}
+    .card-action:hover{background:#2c5b46}
+    .card-action.added{background:#e5eee4;color:var(--pine)}
+    .empty{display:none;text-align:center;padding:50px 20px;background:#fff;border:1px dashed #cbd7c9;border-radius:15px;color:#79877b;font-size:13px}
+    .catalog-note{text-align:center;font-size:11px;color:#8b988e;margin:26px 0 0}
+    .about{padding:0 0 100px}
+    .about-wrap{display:grid;grid-template-columns:1fr 1fr;background:var(--pine);border-radius:29px;overflow:hidden;min-height:440px}
+    .about-image{position:relative;overflow:hidden;background:#253d32}
+    .about-image img{width:100%;height:100%;object-fit:cover;opacity:.8;filter:saturate(.8)}
+    .about-image::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(25,58,48,.1))}
+    .about-image-note{position:absolute;bottom:26px;left:32px;color:#fff;background:rgba(15,31,24,.65);padding:11px 15px;border-radius:50px;font-size:11px;font-weight:700;backdrop-filter:blur(6px);z-index:2}
+    .about-copy{padding:67px 61px;display:flex;flex-direction:column;justify-content:center;color:#fff}
+    .about-copy .eyebrow{color:#c6debb}
+    .about-copy h2{color:white;font-size:clamp(30px,3vw,44px);margin:20px 0 22px;line-height:1.22}
+    .about-copy h2 em{color:var(--gold);font-style:normal}
+    .about-copy p{font-size:13px;color:#c4d5c9;line-height:1.95;max-width:420px;margin-bottom:28px}
+    .about-copy a{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-size:12px;font-weight:800}
+    .how{background:#f0f3eb;padding:95px 0}
+    .how-title{text-align:center;max-width:530px;margin:0 auto 48px}
+    .how-title h2{margin-top:13px}
+    .how-title p{font-size:13px;color:#79867d;line-height:1.8;margin-top:17px}
+    .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .how-card{padding:34px;background:#fff;border:1px solid #e4ebe1;border-radius:19px;position:relative}
+    .step-num{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#eaf0e7;color:var(--pine);font-weight:800;font-size:14px;margin-bottom:28px}
+    .how-card h3{font-size:17px;letter-spacing:-.6px;margin-bottom:11px}
+    .how-card p{color:#7a887f;font-size:12px;line-height:1.9;margin:0}
+    .how-card .num-bg{position:absolute;right:27px;top:25px;color:#e2eae0;font-size:49px;font-weight:800;font-family:Manrope,sans-serif}
+    .faq-section{padding:100px 0}
+    .faq-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px}
+    .faq-layout h2{font-size:40px;line-height:1.2;letter-spacing:-2px;color:var(--pine);margin:14px 0 18px}
+    .faq-layout .intro{font-size:13px;line-height:1.8;color:#7a8a7e}
+    .faq-item{border-bottom:1px solid #dae3d9}
+    .faq-item:first-child{border-top:1px solid #dae3d9}
+    .faq-item summary{list-style:none;cursor:pointer;padding:21px 4px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;font-weight:800;color:#304a37}
+    .faq-item summary::-webkit-details-marker{display:none}
+    .faq-item summary::after{content:"+";font-size:22px;color:#66806c;font-weight:400}
+    .faq-item[open] summary::after{content:"−"}
+    .faq-item p{color:#7d897e;font-size:12px;line-height:1.9;margin:0 25px 22px 4px}
+    .contact{padding:0 0 98px}
+    .contact-box{background:#e1e9dc;border-radius:25px;padding:60px;display:flex;align-items:center;justify-content:space-between;gap:30px;position:relative;overflow:hidden}
+    .contact-box::after{content:"✳";position:absolute;right:250px;bottom:-111px;font-size:285px;line-height:1;color:#ccdcc7;pointer-events:none}
+    .contact-box>div,.contact-box>a{position:relative;z-index:2}
+    .contact-box h2{margin:13px 0 13px}
+    .contact-box p{font-size:13px;color:#718172;max-width:540px;line-height:1.8;margin:0}
+    .footer{background:#11291f;color:#f1f4ed;padding:58px 0 24px}
+    .footer-content{display:grid;grid-template-columns:1.4fr .9fr .9fr;gap:35px;padding-bottom:47px}
+    .footer-brand .brand-name,.footer-brand .brand-name small{color:#f5f6ef}
+    .footer-brand .brand-mark{background:#304b39}
+    .footer-brand p{max-width:300px;font-size:12px;color:#a9bdac;line-height:1.9;margin:19px 0 0}
+    .footer h4{font-size:12px;letter-spacing:.3px;margin:3px 0 20px}
+    .footer-links{display:grid;gap:12px}
+    .footer-links a,.footer-links span{font-size:12px;color:#a9bdac}
+    .footer-links a:hover{color:var(--gold)}
+    .foot-bottom{padding-top:20px;border-top:1px solid #2c4635;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:10px;color:#849e8e;line-height:1.5}
+    .floating-wa{position:fixed;right:24px;bottom:24px;z-index:36;width:56px;height:56px;border-radius:20px;border:0;background:var(--pine);color:white;box-shadow:0 10px 30px rgba(25,58,48,.25);display:grid;place-items:center;transition:.2s}
+    .floating-wa:hover{transform:translateY(-3px);background:#2c5b46}
+    .floating-wa svg{width:25px;height:25px;stroke:currentColor;fill:none;stroke-width:1.8}
+    .overlay{position:fixed;inset:0;background:rgba(13,30,23,.55);z-index:80;opacity:0;visibility:hidden;transition:opacity .23s,visibility .23s}
+    .overlay.active{visibility:visible;opacity:1}
+    .drawer{position:fixed;right:0;top:0;height:100dvh;max-width:100%;width:440px;z-index:81;background:#fff;transform:translateX(101%);transition:transform .28s ease;box-shadow:-20px 0 60px rgba(0,0,0,.12);display:flex;flex-direction:column}
+    .drawer.active{transform:translateX(0)}
+    .drawer-head{padding:25px 27px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .drawer-head h3{font-size:20px;letter-spacing:-.8px;margin:0}
+    .drawer-head p{font-size:11px;color:#87978b;margin:7px 0 0}
+    .close-btn{border:0;background:#edf2ea;border-radius:10px;width:37px;height:37px;font-size:22px;display:grid;place-items:center;color:var(--pine)}
+    .drawer-items{flex:1;overflow:auto;padding:22px 27px}
+    .drawer-item{display:flex;align-items:center;gap:15px;padding:12px 0;border-bottom:1px solid #edf1e9}
+    .drawer-thumb{width:70px;height:75px;flex:0 0 70px;display:grid;place-items:center;border-radius:11px;background:var(--tone)}
+    .drawer-thumb img{max-width:80%;max-height:80%;object-fit:contain;mix-blend-mode:multiply}
+    .drawer-item b{display:block;font-size:12px;margin-bottom:6px;color:var(--pine)}
+    .drawer-item span{font-size:10px;color:#819283}
+    .drawer-item button{margin-left:auto;border:0;background:transparent;color:#8b9a8c;text-decoration:underline;font-size:10px}
+    .drawer-empty{text-align:center;color:#87978b;font-size:12px;line-height:1.8;padding:85px 12px}
+    .drawer-empty strong{display:block;font-size:25px;margin-bottom:15px}
+    .drawer-foot{border-top:1px solid var(--line);padding:25px 27px}
+    .drawer-foot label{font-size:11px;color:#49634c;font-weight:800;display:block;margin-bottom:9px}
+    .drawer-foot textarea{width:100%;border:1px solid #dfe8dd;border-radius:11px;padding:11px 12px;min-height:76px;max-height:110px;resize:vertical;font-size:12px;color:var(--pine);outline:none}
+    .drawer-foot .btn{width:100%;margin-top:14px}
+    .drawer-foot small{display:block;color:#90a093;line-height:1.5;font-size:10px;margin-top:11px;text-align:center}
+    .toast{position:fixed;left:50%;bottom:29px;transform:translate(-50%,30px);background:var(--deep);color:white;z-index:100;border-radius:11px;padding:14px 20px;font-size:12px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:.2s;max-width:calc(100vw - 25px);text-align:center}
+    .toast.active{opacity:1;transform:translate(-50%,0)}
+    .mobile-panel{display:none}
+    @media(max-width:1020px){
+      .navlinks{gap:18px}.hero-layout{gap:28px}.hero h1{font-size:clamp(43px,5vw,58px);letter-spacing:-3px}.hero-art{height:480px}.art-title{font-size:37px}
+      .about-copy{padding:40px}.contact-box{padding:42px}.product-image{height:250px}
+    }
+    @media(max-width:780px){
+      .nav{min-height:70px}.navlinks,.nav-actions>.btn{display:none}.mobile-menu-btn{display:grid}
+      .mobile-panel{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);padding:12px 24px 22px;border-top:1px solid #e8eee5;box-shadow:0 12px 25px rgba(0,0,0,.06)}
+      .mobile-panel.active{display:grid;gap:8px}
+      .mobile-panel a{padding:12px 3px;font-size:13px;font-weight:700}
+      .hero{padding:35px 0 65px}.hero-layout{grid-template-columns:1fr;gap:16px}.hero-copy{padding:15px 0}.hero h1{font-size:clamp(43px,8vw,63px);max-width:650px}.hero p{max-width:520px}.hero-foot{margin-top:24px}
+      .hero-art{max-width:620px;width:100%;margin:auto;height:510px}
+      .steps-inner{grid-template-columns:1fr 1fr}.strip-item:last-child{grid-column:1/-1}
+      .section{padding:72px 0}.section-head{align-items:start;flex-direction:column;gap:13px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .about{padding-bottom:70px}.about-wrap{grid-template-columns:1fr}.about-image{height:320px}.about-copy{padding:48px}
+      .how{padding:70px 0}.how-grid{grid-template-columns:1fr}.how-card{padding:25px}.step-num{margin-bottom:18px}
+      .faq-layout{grid-template-columns:1fr;gap:25px}.faq-section{padding:72px 0}.contact-box{flex-direction:column;align-items:start}
+      .footer-content{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}
+    }
+    @media(max-width:520px){
+      .container{padding-left:18px;padding-right:18px}.topbar{font-size:10px;padding:9px 8px}
+      .brand-name{font-size:16px}.brand-name small{font-size:7.5px}.brand-mark{width:36px;height:36px}
+      .hero h1{font-size:44px;letter-spacing:-2.9px}.hero p{font-size:13px}.hero-buttons .btn{min-height:45px;padding:0 15px;font-size:11px}
+      .hero-art{height:390px;border-radius:22px}.art-title{top:30px;left:24px;font-size:29px;letter-spacing:-1.7px}.decor-small{top:17px;right:14px;font-size:8px}.art-a{top:42%;left:5%;width:51%;height:50%}.art-b{top:33%;right:4%;width:47%;height:47%}.art-stamp{width:78px;height:78px;font-size:9px;bottom:15px;right:12px}.art-stamp::before{top:6px;font-size:13px}
+      .steps-inner{display:flex;flex-direction:column;gap:0}.strip-item{padding:10px 4px}.steps-strip{padding:10px 0}
+      .section-head h2,.about h2,.how h2,.contact h2{font-size:34px;letter-spacing:-1.8px}
+      .catalog-tools{align-items:stretch}.filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;width:100%;-webkit-overflow-scrolling:touch}.filter{white-space:nowrap}.search{width:100%;height:44px}
+      .product-grid{gap:12px}.product-image{height:190px;padding:18px 13px}.product-body{padding:16px 13px}.product-body h3{font-size:15px;min-height:36px}.product-description{font-size:11px;min-height:53px}.product-brand{font-size:9px}.product-badge{font-size:9px;top:10px;left:10px}.product-bottom{flex-wrap:wrap}.price-label{font-size:10px}.card-action{font-size:10px;padding:10px 9px;width:100%;justify-content:center}
+      .about-image{height:280px}.about-copy{padding:37px 28px}.how-title h2{font-size:33px}.faq-layout h2{font-size:33px}.contact-box{padding:35px 27px}.contact-box .btn{width:100%}
+      .footer{padding-top:44px}.footer-content{gap:30px}.floating-wa{right:15px;bottom:15px;width:51px;height:51px;border-radius:16px}
+    }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topbar">Cuidado começa com boas escolhas <span>✳</span> Conheça nossa seleção</div>
+  <header class="header" id="inicio">
+    <div class="container nav">
+      <a href="#inicio" class="brand" aria-label="Provera Produtos Naturais, início">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span class="brand-name">provera<small>produtos naturais</small></span>
+      </a>
+      <nav class="navlinks" aria-label="Navegação principal">
+        <a href="#produtos">Produtos</a><a href="#sobre">A Provera</a><a href="#como-comprar">Como comprar</a><a href="#duvidas">Dúvidas</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="open-cart" aria-label="Abrir minha seleção de produtos" type="button">
+          <svg viewBox="0 0 24 24"><path d="M3 4h2l2 12h12l2-9H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+          <span class="count" id="cart-count">0</span>
+        </button>
+        <a class="btn primary" id="header-contact" href="https://www.instagram.com/proveraprodutosnaturais/" target="_blank" rel="noopener noreferrer">Fale com a Provera <span aria-hidden="true">↗</span></a>
+        <button class="icon-btn mobile-menu-btn" id="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-panel" id="mobile-panel" aria-label="Navegação móvel">
+      <a href="#produtos">Produtos</a><a href="#sobre">A Provera</a><a href="#como-comprar">Como comprar</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <span class="hero-tag"><span class="dot"></span> Sua rotina merece esse cuidado</span>
+          <h1 id="hero-title">Bem-estar em cada <em>escolha.</em></h1>
+          <p>Produtos para cuidar de você no seu ritmo. Explore nossa seleção de suplementos, vitaminas, cuidados pessoais e outras opções para o dia a dia.</p>
+          <div class="hero-buttons">
+            <a class="btn primary" href="#produtos">Explorar produtos <span aria-hidden="true">↗</span></a>
+            <a class="btn outline" href="#como-comprar">Como comprar <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-foot"><div class="hero-foot-line"></div><p>PROVERA PRODUTOS NATURAIS<br>São Paulo · atendimento sob consulta</p></div>
+        </div>
+        <div class="hero-art" aria-label="Produtos da seleção Provera">
+          <span class="decor-small">SELEÇÃO PROVERA · 2026</span>
+          <div class="art-title">Pequenos<br>cuidados.<span class="star">✳</span><br><i>Todo dia.</i></div>
+          <div class="art-card art-a"><img src="https://imageswscdn.wslojas.com.br/files/8790/produto-creatina-pura-300-gramas-1164.png" alt="Creatina Nature's Prime" fetchpriority="high"></div>
+          <div class="art-card art-b"><img src="https://cdn-meloja.nyc3.cdn.digitaloceanspaces.com/stores/uploads/6268770/conversions/large.jpg" alt="HeyHair para Cabelos" fetchpriority="high"></div>
+          <div class="art-stamp"><span>Seu cuidado,<br>suas escolhas.</span></div>
+          <div class="art-leaf" aria-hidden="true">✳</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps-strip" aria-label="Por que conhecer nossa seleção">
+      <div class="container steps-inner">
+        <div class="strip-item"><div class="strip-icon" aria-hidden="true">✳</div><div><b>Seleção variada</b><span>Opções para diferentes rotinas.</span></div></div>
+        <div class="strip-item"><div class="strip-icon" aria-hidden="true">♡</div><div><b>Escolha no seu ritmo</b><span>Explore e salve seus interesses.</span></div></div>
+        <div class="strip-item"><div class="strip-icon" aria-hidden="true">↗</div><div><b>Atendimento direto</b><span>Confirme detalhes antes de comprar.</span></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="produtos" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">ESCOLHIDOS PARA VOCÊ</span><h2 id="products-title">Conheça nossa seleção.</h2></div>
+          <p>Encontre o que procura, adicione à sua lista e consulte a equipe sobre valores, disponibilidade e entrega.</p>
+        </div>
+        <div class="catalog-tools">
+          <div class="filters" id="filters" aria-label="Filtrar produtos"></div>
+          <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input type="search" id="search-input" placeholder="Buscar produto..." aria-label="Buscar produto"></label>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="empty" id="no-results">Não encontramos produtos com esse filtro. Tente outra busca ou fale com nossa equipe.</div>
+        <p class="catalog-note">Vitrine demonstrativa. Fotos e versões dos produtos, preços e estoque sujeitos à confirmação.</p>
+      </div>
+    </section>
+
+    <section class="about" id="sobre" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-wrap">
+          <div class="about-image">
+            <img loading="lazy" src="https://hotmart.s3.amazonaws.com/product_pictures/71262ee9-f8c5-4607-85f3-982a9a8eeebc/1000848953.jpg" alt="Produtos Velmo Black com frutas em uma composição ilustrativa">
+            <span class="about-image-note">Cuidado que acompanha a rotina ✳</span>
+          </div>
+          <div class="about-copy">
+            <span class="eyebrow">MAIS DO QUE UMA VITRINE</span>
+            <h2 id="about-title">Suas escolhas de bem-estar <em>merecem atenção.</em></h2>
+            <p>Na Provera, você pode conhecer diferentes categorias de produtos e conversar diretamente sobre o que procura. A proposta é tornar sua escolha mais simples, com informações claras e atendimento próximo.</p>
+            <a href="https://www.instagram.com/proveraprodutosnaturais/" target="_blank" rel="noopener noreferrer">Conheça nosso Instagram <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="como-comprar" aria-labelledby="how-title">
+      <div class="container">
+        <div class="how-title"><span class="eyebrow">SIMPLES ASSIM</span><h2 id="how-title">Como fazer seu pedido?</h2><p>Uma forma prática de conhecer nossos produtos e começar seu atendimento.</p></div>
+        <div class="how-grid">
+          <div class="how-card"><span class="num-bg">01</span><div class="step-num">01</div><h3>Explore a seleção</h3><p>Navegue pelas categorias, veja os produtos e escolha os que chamam sua atenção.</p></div>
+          <div class="how-card"><span class="num-bg">02</span><div class="step-num">02</div><h3>Monte sua lista</h3><p>Use o botão “Adicionar” para reunir os itens que você quer consultar.</p></div>
+          <div class="how-card"><span class="num-bg">03</span><div class="step-num">03</div><h3>Converse com a equipe</h3><p>Envie sua seleção e confirme preços, disponibilidade, entrega e informações de cada produto.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section" id="duvidas" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div><span class="eyebrow">PRECISA DE AJUDA?</span><h2 id="faq-title">Dúvidas<br>frequentes.</h2><p class="intro">Não encontrou o que procura? Entre em contato e consulte diretamente a equipe.</p><a href="#contato" class="btn outline">Falar com a Provera <span aria-hidden="true">↗</span></a></div>
+        <div>
+          <details class="faq-item"><summary>Posso comprar diretamente pelo site?</summary><p>Esta versão funciona como catálogo de produtos. Você pode montar sua seleção e enviá-la à equipe para confirmar as condições da compra.</p></details>
+          <details class="faq-item"><summary>Como vejo preços e disponibilidade?</summary><p>Os valores e o estoque devem ser confirmados no atendimento. Assim você recebe informações atualizadas sobre os produtos de interesse.</p></details>
+          <details class="faq-item"><summary>Vocês fazem entregas?</summary><p>Consulte a equipe para verificar as regiões atendidas, modalidades de entrega e prazos disponíveis.</p></details>
+          <details class="faq-item"><summary>Como sei qual suplemento escolher?</summary><p>Consulte a composição, orientações e advertências da embalagem. Para recomendações de uso individualizadas, procure um profissional de saúde habilitado.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-box">
+          <div><span class="eyebrow">VAMOS CONVERSAR?</span><h2 id="contact-title">Seu próximo cuidado começa aqui.</h2><p>Tem dúvidas ou procura algum produto específico? Nossa equipe pode ajudar você a consultar as opções disponíveis.</p></div>
+          <a class="btn primary" href="https://www.instagram.com/proveraprodutosnaturais/" id="bottom-contact" target="_blank" rel="noopener noreferrer">Entrar em contato <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand"><a href="#inicio" class="brand"><span class="brand-mark" aria-hidden="true">P</span><span class="brand-name">provera<small>produtos naturais</small></span></a><p>Uma seleção de produtos para acompanhar sua rotina de bem-estar e cuidados pessoais.</p></div>
+        <div><h4>Navegue</h4><div class="footer-links"><a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#sobre">A Provera</a><a href="#como-comprar">Como comprar</a></div></div>
+        <div><h4>Fale conosco</h4><div class="footer-links"><a href="https://www.instagram.com/proveraprodutosnaturais/" target="_blank" rel="noopener noreferrer">Instagram @proveraprodutosnaturais ↗</a><span>São Paulo · SP</span><a id="footer-phone" href="https://www.instagram.com/proveraprodutosnaturais/" target="_blank" rel="noopener noreferrer">Consultar atendimento ↗</a></div></div>
+      </div>
+      <div class="foot-bottom"><span>© <span id="year"></span> Provera Produtos Naturais. Vitrine demonstrativa.</span><span>Suplementos não substituem alimentação equilibrada. Consulte os rótulos e orientações de uso.</span></div>
+    </div>
+  </footer>
+
+  <button class="floating-wa" id="floating-contact" type="button" aria-label="Conversar com a Provera">
+    <svg viewBox="0 0 24 24"><path d="M21 11.7a8.8 8.8 0 0 1-13 7.8L3 21l1.5-5A8.8 8.8 0 1 1 21 11.7Z"/><path d="M8 9c.5 2.8 3.1 5.2 6 6.3.7.3 1.5-.6 1.9-1.2"/></svg>
+  </button>
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-label="Minha seleção de produtos" aria-modal="true" aria-hidden="true">
+    <div class="drawer-head"><div><h3>Minha seleção <span aria-hidden="true">✳</span></h3><p>Produtos que você deseja consultar</p></div><button type="button" class="close-btn" id="close-drawer" aria-label="Fechar seleção">×</button></div>
+    <div class="drawer-items" id="drawer-items"></div>
+    <div class="drawer-foot"><label for="cart-note">Alguma observação? (opcional)</label><textarea id="cart-note" placeholder="Ex.: Gostaria de saber sobre entrega..."></textarea><button type="button" class="btn primary" id="send-selection">Enviar seleção para atendimento <span aria-hidden="true">↗</span></button><small>O envio abre uma conversa externa. Não há pagamento neste site.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // CONFIGURAR ANTES DA PUBLICAÇÃO DEFINITIVA:
+    // Número obtido de cadastro público de revendedor Montes Verdes e NÃO confirmado com o cliente.
+    // Até a confirmação, a vitrine abre o Instagram; nunca enviar leads a um número incerto.
+    const CONFIG = {
+      instagram: "https://www.instagram.com/proveraprodutosnaturais/",
+      whatsappPhone: "", // Substituir por número com DDI, exemplo: "5511999999999", APÓS confirmação.
+      businessName: "Provera Produtos Naturais"
+    };
+    const products = [
+      {id:"creatina",name:"Creatina 100% Pure",brand:"Nature's Prime",category:"Performance",desc:"Creatina monohidratada em pó. Consulte a apresentação disponível.",tone:"#edf0ec",image:"https://imageswscdn.wslojas.com.br/files/8790/produto-creatina-pura-300-gramas-1164.png"},
+      {id:"velmo",name:"Velmo Black",brand:"Velmora",category:"Bem-estar",desc:"Linha de suplementos Velmo Black. Confira as versões disponíveis.",tone:"#e6efed",image:"https://www.minhavitrine.pro/products/1a148e9a-41d0-4f07-9f49-036c775e3c06.png?dpl=dpl_BAPDVkX5ydqMKYgtiZeKzkWTj9TP"},
+      {id:"heyhair",name:"HeyHair para Cabelos",brand:"HeyHair",category:"Beleza",desc:"Suplemento alimentar em cápsulas para cuidados com os cabelos.",tone:"#f5edf4",image:"https://cdn-meloja.nyc3.cdn.digitaloceanspaces.com/stores/uploads/6268770/conversions/large.jpg"},
+      {id:"superimune",name:"Super Imune",brand:"Nature's Prime",category:"Vitaminas",desc:"Suplemento alimentar com vitaminas e minerais. Consulte o rótulo.",tone:"#faf2e6",image:"https://http2.mlstatic.com/D_NQ_NP_859310-MLB84911883382_052025-O.webp"},
+      {id:"gummy",name:"Creatina Gummy",brand:"Velmora",category:"Performance",desc:"Creatina em formato de gomas. Confirme a apresentação e composição.",tone:"#f9edf1",image:"https://http2.mlstatic.com/D_874375-MLB109547945134_042026-C.jpg"},
+      {id:"vinagre",name:"Vinagre de Maçã",brand:"Montes Verdes",category:"Alimentação",desc:"Vinagre de maçã Montes Verdes, embalagem de 530 ml.",tone:"#f5f0e5",image:"https://images.tcdn.com.br/img/img_prod/1120499/vinagre_de_ma_montes_verdes_530ml_1_20260127164508_9fcfb4922065.jpg"}
+    ];
+    const categories = ["Todos","Performance","Bem-estar","Beleza","Vitaminas","Alimentação"];
+    const grid = document.getElementById("product-grid");
+    const filters = document.getElementById("filters");
+    const searchInput = document.getElementById("search-input");
+    const selected = new Set();
+    let activeCategory = "Todos";
+    let lastFocus = null;
+    let toastTimer = null;
+
+    function track(eventName, details) {
+      if (!window.dataLayer) window.dataLayer = [];
+      window.dataLayer.push(Object.assign({event:eventName}, details || {}));
+    }
+    function normalize(s) {
+      return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+    }
+    function renderFilters() {
+      filters.innerHTML = categories.map(function(cat) {
+        return '<button class="filter" type="button" data-filter="' + cat + '" aria-pressed="' + (cat === activeCategory) + '">' + cat + '</button>';
+      }).join("");
+    }
+    function renderProducts() {
+      const query = normalize(searchInput.value.trim());
+      const visible = products.filter(function(p) {
+        return (activeCategory === "Todos" || p.category === activeCategory) &&
+          normalize(p.name + " " + p.brand + " " + p.category).includes(query);
+      });
+      grid.innerHTML = visible.map(function(p) {
+        const added = selected.has(p.id);
+        return '<article class="product">' +
+          '<div class="product-image" style="--tone:' + p.tone + '"><span class="product-badge">' + p.category + '</span>' +
+          '<img src="' + p.image + '" alt="Produto ' + p.name + ', ' + p.brand + '" loading="lazy" onerror="this.onerror=null;this.style.opacity=0;this.parentElement.classList.add(\'image-unavailable\')">' +
+          '</div><div class="product-body"><p class="product-brand">' + p.brand + '</p><h3>' + p.name + '</h3>' +
+          '<p class="product-description">' + p.desc + '</p><div class="product-bottom"><span class="price-label">Valor sob consulta</span>' +
+          '<button type="button" class="card-action ' + (added?'added':'') + '" data-add="' + p.id + '" aria-pressed="' + added + '">' +
+          (added ? '✓ Adicionado' : '+ Adicionar') + '</button></div></div></article>';
+      }).join("");
+      document.getElementById("no-results").style.display = visible.length ? "none" : "block";
+    }
+    function updateCart() {
+      const count = document.getElementById("cart-count");
+      count.textContent = selected.size;
+      count.classList.toggle("active",selected.size>0);
+      renderProducts();
+      renderDrawer();
+    }
+    function showToast(message) {
+      const el = document.getElementById("toast");
+      el.textContent = message;
+      el.classList.add("active");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function(){el.classList.remove("active")},2700);
+    }
+    function renderDrawer() {
+      const el = document.getElementById("drawer-items");
+      if (!selected.size) {
+        el.innerHTML = '<div class="drawer-empty"><strong>✳</strong>Sua seleção está vazia.<br>Adicione produtos para montar sua consulta.</div>';
+        document.getElementById("send-selection").disabled = true;
+        document.getElementById("send-selection").style.opacity = ".5";
+        return;
+      }
+      document.getElementById("send-selection").disabled = false;
+      document.getElementById("send-selection").style.opacity = "1";
+      el.innerHTML = products.filter(function(p){return selected.has(p.id)}).map(function(p){
+        return '<div class="drawer-item"><div class="drawer-thumb" style="--tone:' + p.tone + '"><img loading="lazy" src="' + p.image + '" alt=""></div>' +
+          '<div><b>' + p.name + '</b><span>' + p.brand + '</span></div><button type="button" data-remove="' + p.id + '" aria-label="Remover ' + p.name + '">Remover</button></div>';
+      }).join("");
+    }
+    function toggleProduct(id) {
+      const p=products.find(function(item){return item.id===id});
+      if(!p)return;
+      if(selected.has(id)){selected.delete(id);showToast("Produto removido da seleção");}
+      else{selected.add(id);showToast(p.name+" adicionado à sua seleção");}
+      updateCart();
+      track("provera_product_selection",{product_id:id,selection_count:selected.size});
+    }
+    function openDrawer() {
+      lastFocus = document.activeElement;
+      document.getElementById("overlay").classList.add("active");
+      document.getElementById("drawer").classList.add("active");
+      document.getElementById("drawer").setAttribute("aria-hidden","false");
+      document.body.classList.add("locked");
+      document.getElementById("close-drawer").focus();
+    }
+    function closeDrawer() {
+      document.getElementById("overlay").classList.remove("active");
+      document.getElementById("drawer").classList.remove("active");
+      document.getElementById("drawer").setAttribute("aria-hidden","true");
+      document.body.classList.remove("locked");
+      if(lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+    function contactUrl(message) {
+      if (CONFIG.whatsappPhone && /^55\d{10,11}$/.test(CONFIG.whatsappPhone)) {
+        return "https://wa.me/" + CONFIG.whatsappPhone + "?text=" + encodeURIComponent(message);
+      }
+      return CONFIG.instagram;
+    }
+    function goContact(source,message) {
+      const hasWhatsapp=!!(CONFIG.whatsappPhone && /^55\d{10,11}$/.test(CONFIG.whatsappPhone));
+      track("provera_contact_click",{source:source,channel:hasWhatsapp?"whatsapp":"instagram",selected_items:selected.size});
+      if(!hasWhatsapp && source==="selection") {
+        // Sem um número verificado, deixa a mensagem pronta para copiar antes de abrir o Instagram.
+        if(navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(message).then(function(){
+            showToast("Seleção copiada. Cole a mensagem no Direct do Instagram.");
+          }).catch(function(){showToast("Envie sua seleção pelo Direct do Instagram.");});
+        }else{showToast("Envie sua seleção pelo Direct do Instagram.");}
+      }
+      window.open(contactUrl(message),"_blank","noopener,noreferrer");
+    }
+    document.addEventListener("click",function(e){
+      const filter=e.target.closest("[data-filter]");
+      if(filter){activeCategory=filter.dataset.filter;renderFilters();renderProducts();track("provera_catalog_filter",{category:activeCategory});return;}
+      const add=e.target.closest("[data-add]");
+      if(add){toggleProduct(add.dataset.add);return;}
+      const remove=e.target.closest("[data-remove]");
+      if(remove){toggleProduct(remove.dataset.remove);return;}
+    });
+    searchInput.addEventListener("input",renderProducts);
+    document.getElementById("open-cart").addEventListener("click",openDrawer);
+    document.getElementById("close-drawer").addEventListener("click",closeDrawer);
+    document.getElementById("overlay").addEventListener("click",closeDrawer);
+    document.addEventListener("keydown",function(e){
+      if(e.key==="Escape"&&document.getElementById("drawer").classList.contains("active"))closeDrawer();
+      if(e.key==="Tab"&&document.getElementById("drawer").classList.contains("active")){
+        const nodes=Array.from(document.getElementById("drawer").querySelectorAll("button:not([disabled]),textarea"));
+        if(!nodes.length)return;
+        if(e.shiftKey && document.activeElement===nodes[0]){e.preventDefault();nodes[nodes.length-1].focus();}
+        else if(!e.shiftKey && document.activeElement===nodes[nodes.length-1]){e.preventDefault();nodes[0].focus();}
+      }
+    });
+    document.getElementById("send-selection").addEventListener("click",function(){
+      const lines=products.filter(function(p){return selected.has(p.id)}).map(function(p){return "• "+p.name+" — "+p.brand});
+      const note=document.getElementById("cart-note").value.trim();
+      const message="Olá! Vi os produtos no site da Provera Produtos Naturais e gostaria de consultar valores e disponibilidade:\n\n"+lines.join("\n")+(note?"\n\nObservação: "+note:"")+"\n\nPodem me ajudar?";
+      goContact("selection",message);
+    });
+    document.getElementById("floating-contact").addEventListener("click",function(){
+      goContact("floating","Olá! Conheci a Provera pelo site e gostaria de informações sobre os produtos.");
+    });
+    ["header-contact","bottom-contact","footer-phone"].forEach(function(id){
+      const link=document.getElementById(id);
+      link.href=contactUrl("Olá! Vim pelo site da Provera e gostaria de atendimento.");
+      if(CONFIG.whatsappPhone && /^55\d{10,11}$/.test(CONFIG.whatsappPhone)){
+        if(id==="footer-phone")link.textContent="Atendimento por WhatsApp ↗";
+      }
+      link.addEventListener("click",function(){track("provera_contact_click",{source:id,channel:CONFIG.whatsappPhone?"whatsapp":"instagram"})});
+    });
+    const menuBtn=document.getElementById("menu-btn");
+    menuBtn.addEventListener("click",function(){
+      const isOpen=document.getElementById("mobile-panel").classList.toggle("active");
+      menuBtn.setAttribute("aria-expanded",String(isOpen));
+      menuBtn.setAttribute("aria-label",isOpen?"Fechar menu":"Abrir menu");
+    });
+    document.getElementById("mobile-panel").addEventListener("click",function(e){
+      if(e.target.tagName==="A"){this.classList.remove("active");menuBtn.setAttribute("aria-expanded","false");}
+    });
+    document.getElementById("year").textContent=new Date().getFullYear();
+    renderFilters();renderProducts();renderDrawer();
+  </script>
+</body>
+</html>
