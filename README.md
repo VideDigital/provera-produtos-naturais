@@ -12,7 +12,7 @@ Vitrine comercial em HTML, CSS e JavaScript, destinada ao GitHub Pages.
 
 ## Imagens
 
-O catálogo procura imagens em `assets/products/<id>.webp`. O pacote de imagens recortadas dos materiais fornecidos deve ser extraído na raiz deste repositório, mantendo a pasta `assets/products/`. Enquanto não forem enviadas, as imagens antigas disponíveis são utilizadas como fallback e os demais cards exibem “Foto em atualização”.
+As 28 imagens recortadas dos materiais fornecidos estão hospedadas no próprio repositório, em `assets/products/<id>.webp`, no formato WebP. A origem e autorização de uso devem ser validadas antes da publicação definitiva.
 
 ## Referências
 
