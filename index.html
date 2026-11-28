@@ -268,6 +268,9 @@
   @media(max-width:780px){.hero-layout{grid-template-columns:1fr;padding:0;max-width:none}.hero-copy{padding:35px 24px 20px;max-width:none}.hero h1{font-size:clamp(42px,7.8vw,64px)}.hero p{max-width:490px}.hero-art.hero-art-approved{width:100%;max-width:none;height:auto;aspect-ratio:913/338;margin:0}.hero-art-approved .hero-composition{width:100%;height:auto;object-fit:contain;mask-image:linear-gradient(to bottom,transparent 0%,#000 9%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 9%)}}
   @media(max-width:520px){.hero-copy{padding:30px 18px 17px}.hero h1{font-size:44px}.hero-buttons{margin-top:20px}.hero-foot{margin-top:18px}}
 
+
+.product{display:flex;flex-direction:column}.product-body{flex:1;display:flex;flex-direction:column}.product-image img{mix-blend-mode:normal;border-radius:10px;width:auto;max-width:100%;object-fit:contain}.product-prices{margin-top:auto;display:flex;flex-direction:column;gap:4px;padding:12px 0 16px}.product-prices del{font-size:12px;color:#877e70}.price-prefix{font-size:11px;color:#756b59}.product-prices strong{font-size:27px;color:#171717;letter-spacing:-.8px}.product-bottom{display:grid;grid-template-columns:1fr;gap:8px;padding-top:12px}.card-action,.buy-action{width:100%;min-height:42px;justify-content:center;text-align:center}.buy-action{border:1px solid #d8bd70;border-radius:9px;background:transparent;color:#292219;font-size:12px;font-weight:800}.buy-action:hover{background:#fff2cb}.offer-label{display:grid;gap:5px;margin:0 0 8px;font-size:11px;font-weight:700;color:#6a5c43}.offer-label select,.drawer-foot input{width:100%;padding:10px;border:1px solid #e1d5bc;border-radius:9px;background:white;color:#25211a;font:inherit}.drawer-foot input{margin-bottom:12px;font-size:12px}.cart-summary{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 0 16px;color:#292219;font-size:12px}.cart-summary strong{font-size:18px}.cart-info{flex:1;min-width:0}.qty-controls{display:flex;align-items:center;gap:8px;margin-top:8px}.qty-controls button{width:26px;height:26px;margin:0;background:#f2ebdc;color:#25211a;text-decoration:none;border-radius:6px;font-size:16px}.qty-controls strong{font-size:12px}.drawer-thumb{background:#f3eee5;position:relative}.drawer-thumb img{mix-blend-mode:normal}.drawer-thumb.image-unavailable::after{font-size:8px}.drawer-foot{max-height:48vh;overflow:auto}.image-unavailable::after{content:"Foto em atualização"}.product-image img[hidden]{display:none}@media(max-width:520px){.product-prices strong{font-size:21px}.offer-label select{font-size:10px}.buy-action{font-size:10px}.product-description{min-height:0}.drawer-foot{padding:16px 20px}}
+
 </style>
 </head>
 <body>
@@ -286,7 +289,7 @@
           <svg viewBox="0 0 24 24"><path d="M3 4h2l2 12h12l2-9H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
           <span class="count" id="cart-count">0</span>
         </button>
-        <a class="btn primary" id="header-contact" href="https://www.instagram.com/proveraprodutosnaturais/" target="_blank" rel="noopener noreferrer">Fale com a Provera <span aria-hidden="true">↗</span></a>
+        <a class="btn primary" id="header-contact" href="https://www.instagram.com/proveraprodutosnaturais/" target="_blank" rel="noopener noreferrer">Fale no WhatsApp <span aria-hidden="true">↗</span></a>
         <button class="icon-btn mobile-menu-btn" id="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false">
           <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -325,8 +328,8 @@
     <section class="section" id="produtos" aria-labelledby="products-title">
       <div class="container">
         <div class="section-head">
-          <div><span class="eyebrow">ESCOLHIDOS PARA VOCÊ</span><h2 id="products-title">Nossos destaques.</h2></div>
-          <p>Encontre o que procura, adicione à sua lista e consulte a equipe sobre valores, disponibilidade e entrega.</p>
+          <div><span class="eyebrow">ESCOLHIDOS PARA VOCÊ</span><h2 id="products-title">Nossos produtos.</h2></div>
+          <p>Encontre o que procura, escolha a oferta, adicione ao carrinho e envie o pedido diretamente pelo WhatsApp.</p>
         </div>
         <div class="catalog-tools">
           <div class="filters" id="filters" aria-label="Filtrar produtos"></div>
@@ -334,7 +337,7 @@
         </div>
         <div class="product-grid" id="product-grid" aria-live="polite"></div>
         <div class="empty" id="no-results">Não encontramos produtos com esse filtro. Tente outra busca ou fale com nossa equipe.</div>
-        <p class="catalog-note">Vitrine demonstrativa. Fotos e versões dos produtos, preços e estoque sujeitos à confirmação.</p>
+        <p class="catalog-note">Preços de referência informados nas vitrines. Valores, opções, disponibilidade e entrega sujeitos à confirmação pelo WhatsApp.</p>
       </div>
     </section>
 
@@ -361,7 +364,7 @@
         <div class="how-grid">
           <div class="how-card"><span class="num-bg">01</span><div class="step-num">01</div><h3>Explore a seleção</h3><p>Navegue pelas categorias, veja os produtos e escolha os que chamam sua atenção.</p></div>
           <div class="how-card"><span class="num-bg">02</span><div class="step-num">02</div><h3>Monte sua lista</h3><p>Use o botão “Adicionar” para reunir os itens que você quer consultar.</p></div>
-          <div class="how-card"><span class="num-bg">03</span><div class="step-num">03</div><h3>Converse com a equipe</h3><p>Envie sua seleção e confirme preços, disponibilidade, entrega e informações de cada produto.</p></div>
+          <div class="how-card"><span class="num-bg">03</span><div class="step-num">03</div><h3>Converse com a equipe</h3><p>Envie seu carrinho pelo WhatsApp e confirme valores, disponibilidade, pagamento e entrega.</p></div>
         </div>
       </div>
     </section>
@@ -371,7 +374,7 @@
         <div><span class="eyebrow">PRECISA DE AJUDA?</span><h2 id="faq-title">Dúvidas<br>frequentes.</h2><p class="intro">Não encontrou o que procura? Entre em contato e consulte diretamente a equipe.</p><a href="#contato" class="btn outline">Falar com a Provera <span aria-hidden="true">↗</span></a></div>
         <div>
           <details class="faq-item"><summary>Posso comprar diretamente pelo site?</summary><p>Esta versão funciona como catálogo de produtos. Você pode montar sua seleção e enviá-la à equipe para confirmar as condições da compra.</p></details>
-          <details class="faq-item"><summary>Como vejo preços e disponibilidade?</summary><p>Os valores e o estoque devem ser confirmados no atendimento. Assim você recebe informações atualizadas sobre os produtos de interesse.</p></details>
+          <details class="faq-item"><summary>Como vejo preços e disponibilidade?</summary><p>Os preços exibidos são referências das vitrines. Valores finais e estoque devem ser confirmados no atendimento. Assim você recebe informações atualizadas sobre os produtos de interesse.</p></details>
           <details class="faq-item"><summary>Vocês fazem entregas?</summary><p>Consulte a equipe para verificar as regiões atendidas, modalidades de entrega e prazos disponíveis.</p></details>
           <details class="faq-item"><summary>Como sei qual suplemento escolher?</summary><p>Consulte a composição, orientações e advertências da embalagem. Para recomendações de uso individualizadas, procure um profissional de saúde habilitado.</p></details>
         </div>
@@ -382,7 +385,7 @@
       <div class="container">
         <div class="contact-box">
           <div><span class="eyebrow">VAMOS CONVERSAR?</span><h2 id="contact-title">Seu próximo cuidado começa aqui.</h2><p>Tem dúvidas ou procura algum produto específico? Nossa equipe pode ajudar você a consultar as opções disponíveis.</p></div>
-          <a class="btn primary" href="https://www.instagram.com/proveraprodutosnaturais/" id="bottom-contact" target="_blank" rel="noopener noreferrer">Entrar em contato <span aria-hidden="true">↗</span></a>
+          <a class="btn primary" href="https://www.instagram.com/proveraprodutosnaturais/" id="bottom-contact" target="_blank" rel="noopener noreferrer">Fale no WhatsApp <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -393,7 +396,7 @@
       <div class="footer-content">
         <div class="footer-brand"><a href="#inicio" class="brand"><img class="brand-logo" src="data:image/webp;base64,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" width="58" height="58" alt=""><span class="brand-name">PROVERA<small>PRODUTOS NATURAIS</small></span></a><p>Uma seleção de produtos para acompanhar sua rotina de bem-estar e cuidados pessoais.</p></div>
         <div><h4>Navegue</h4><div class="footer-links"><a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#sobre">A Provera</a><a href="#como-comprar">Como comprar</a></div></div>
-        <div><h4>Fale conosco</h4><div class="footer-links"><a href="https://www.instagram.com/proveraprodutosnaturais/" target="_blank" rel="noopener noreferrer">Instagram @proveraprodutosnaturais ↗</a><a id="footer-phone" href="https://www.instagram.com/proveraprodutosnaturais/" target="_blank" rel="noopener noreferrer">Consultar atendimento ↗</a></div></div>
+        <div><h4>Fale conosco</h4><div class="footer-links"><a href="https://www.instagram.com/proveraprodutosnaturais/" target="_blank" rel="noopener noreferrer">Instagram @proveraprodutosnaturais ↗</a><a id="footer-phone" href="https://www.instagram.com/proveraprodutosnaturais/" target="_blank" rel="noopener noreferrer">WhatsApp (11) 99540-2000 ↗</a></div></div>
       </div>
       <div class="foot-bottom"><span>© <span id="year"></span> Provera Produtos Naturais. Vitrine demonstrativa.</span><span>Suplementos não substituem alimentação equilibrada. Consulte os rótulos e orientações de uso.</span></div>
     </div>
@@ -404,189 +407,77 @@
   </button>
   <div class="overlay" id="overlay"></div>
   <aside class="drawer" id="drawer" role="dialog" aria-label="Minha seleção de produtos" aria-modal="true" aria-hidden="true">
-    <div class="drawer-head"><div><h3>Minha seleção <span aria-hidden="true">✳</span></h3><p>Produtos que você deseja consultar</p></div><button type="button" class="close-btn" id="close-drawer" aria-label="Fechar seleção">×</button></div>
+    <div class="drawer-head"><div><h3>Meu carrinho <span aria-hidden="true">✳</span></h3><p>Revise produtos e quantidades</p></div><button type="button" class="close-btn" id="close-drawer" aria-label="Fechar seleção">×</button></div>
     <div class="drawer-items" id="drawer-items"></div>
-    <div class="drawer-foot"><label for="cart-note">Alguma observação? (opcional)</label><textarea id="cart-note" placeholder="Ex.: Gostaria de saber sobre entrega..."></textarea><button type="button" class="btn primary" id="send-selection">Enviar seleção para atendimento <span aria-hidden="true">↗</span></button><small>O envio abre uma conversa externa. Não há pagamento neste site.</small></div>
+    <div class="drawer-foot"><div class="cart-summary"><span>Total de referência</span><strong id="cart-total">R$ 0,00</strong></div><label for="cart-name">Seu nome (opcional)</label><input id="cart-name" placeholder="Como podemos chamar você?" maxlength="100"><label for="cart-note">Alguma observação? (opcional)</label><textarea id="cart-note" placeholder="Ex.: Gostaria de saber sobre entrega..."></textarea><button type="button" class="btn primary" id="send-selection">Enviar pedido pelo WhatsApp <span aria-hidden="true">↗</span></button><small>Você revisa e envia a mensagem pelo WhatsApp. Valores e entrega serão confirmados no atendimento.</small></div>
   </aside>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
-    // CONFIGURAR ANTES DA PUBLICAÇÃO DEFINITIVA:
-    // Número obtido de cadastro público de revendedor Montes Verdes e NÃO confirmado com o cliente.
-    // Até a confirmação, a vitrine abre o Instagram; nunca enviar leads a um número incerto.
-    const CONFIG = {
-      instagram: "https://www.instagram.com/proveraprodutosnaturais/",
-      whatsappPhone: "", // Substituir por número com DDI, exemplo: "5511999999999", APÓS confirmação.
-      businessName: "Provera Produtos Naturais"
-    };
-    const products = [
-      {id:"creatina",name:"Creatina 100% Pure",brand:"Nature's Prime",category:"Performance",desc:"Creatina monohidratada em pó. Consulte a apresentação disponível.",tone:"#edf0ec",image:"https://imageswscdn.wslojas.com.br/files/8790/produto-creatina-pura-300-gramas-1164.png"},
-      {id:"velmo",name:"Velmo Black",brand:"Velmora",category:"Bem-estar",desc:"Linha de suplementos Velmo Black. Confira as versões disponíveis.",tone:"#e6efed",image:"https://www.minhavitrine.pro/products/1a148e9a-41d0-4f07-9f49-036c775e3c06.png?dpl=dpl_BAPDVkX5ydqMKYgtiZeKzkWTj9TP"},
-      {id:"heyhair",name:"HeyHair para Cabelos",brand:"HeyHair",category:"Beleza",desc:"Suplemento alimentar em cápsulas para cuidados com os cabelos.",tone:"#f5edf4",image:"https://cdn-meloja.nyc3.cdn.digitaloceanspaces.com/stores/uploads/6268770/conversions/large.jpg"},
-      {id:"superimune",name:"Super Imune",brand:"Nature's Prime",category:"Vitaminas",desc:"Suplemento alimentar com vitaminas e minerais. Consulte o rótulo.",tone:"#faf2e6",image:"https://http2.mlstatic.com/D_NQ_NP_859310-MLB84911883382_052025-O.webp"},
-      {id:"gummy",name:"Creatina Gummy",brand:"Velmora",category:"Performance",desc:"Creatina em formato de gomas. Confirme a apresentação e composição.",tone:"#f9edf1",image:"https://http2.mlstatic.com/D_874375-MLB109547945134_042026-C.jpg"},
-      {id:"vinagre",name:"Vinagre de Maçã",brand:"Montes Verdes",category:"Alimentação",desc:"Vinagre de maçã Montes Verdes, embalagem de 530 ml.",tone:"#f5f0e5",image:"https://images.tcdn.com.br/img/img_prod/1120499/vinagre_de_ma_montes_verdes_530ml_1_20260127164508_9fcfb4922065.jpg"}
-    ];
-    const categories = ["Todos","Performance","Bem-estar","Beleza","Vitaminas","Alimentação"];
-    const grid = document.getElementById("product-grid");
-    const filters = document.getElementById("filters");
-    const searchInput = document.getElementById("search-input");
-    const selected = new Set();
-    let activeCategory = "Todos";
-    let lastFocus = null;
-    let toastTimer = null;
 
-    function track(eventName, details) {
-      if (!window.dataLayer) window.dataLayer = [];
-      window.dataLayer.push(Object.assign({event:eventName}, details || {}));
-    }
-    function normalize(s) {
-      return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-    }
-    function renderFilters() {
-      filters.innerHTML = categories.map(function(cat) {
-        return '<button class="filter" type="button" data-filter="' + cat + '" aria-pressed="' + (cat === activeCategory) + '">' + cat + '</button>';
+    const CONFIG = {"instagram":"https://www.instagram.com/proveraprodutosnaturais/","whatsappPhone":"5511995402000","businessName":"Provera Produtos Naturais"};
+    const products = [{"id":"colageno-hidrolisado","name":"Colágeno Hidrolisado em Pó Verisol","brand":"Nature's Prime","category":"Beleza","desc":"Colágeno em pó. Consulte composição e apresentação.","image":"assets/products/colageno-hidrolisado.webp","fallback":"","price":149,"oldPrice":164.9,"options":[{"label":"Oferta principal","price":149,"from":false}]},{"id":"power-caps","name":"Power Caps Woman","brand":"Nature's Prime","category":"Beleza","desc":"Suplemento em cápsulas para a linha de cuidados pessoais.","image":"assets/products/power-caps.webp","fallback":"","price":139,"oldPrice":149,"options":[{"label":"Oferta principal","price":139,"from":false}]},{"id":"heyhair","name":"HeyHair (60 cápsulas)","brand":"Velmora","category":"Beleza","desc":"Suplemento alimentar em cápsulas. Opções de compra disponíveis.","image":"assets/products/heyhair.webp","fallback":"https://cdn-meloja.nyc3.cdn.digitaloceanspaces.com/stores/uploads/6268770/conversions/large.jpg","price":197,"oldPrice":209,"options":[{"label":"Oferta principal","price":197,"from":false},{"label":"1 mês — oferta a partir de","price":118.2,"from":true},{"label":"3 meses","price":297,"from":false},{"label":"5 meses","price":397,"from":false}]},{"id":"vinagre","name":"Vinagre de Maçã Vivo","brand":"Montes Verdes","category":"Alimentação","desc":"Vinagre de maçã vivo.","image":"assets/products/vinagre.webp","fallback":"https://images.tcdn.com.br/img/img_prod/1120499/vinagre_de_ma_montes_verdes_530ml_1_20260127164508_9fcfb4922065.jpg","price":40,"oldPrice":45,"options":[{"label":"Oferta principal","price":40,"from":false}]},{"id":"velmo-drink","name":"Velmo Black Drink — Morango","brand":"Velmora","category":"Bem-estar","desc":"Produto em pó para preparo de bebida, sabor morango.","image":"assets/products/velmo-drink.webp","fallback":"","price":209.9,"oldPrice":245.8,"options":[{"label":"Oferta principal","price":209.9,"from":false},{"label":"1 unidade — oferta a partir de","price":125.94,"from":true},{"label":"3 meses","price":335.7,"from":false},{"label":"5 meses","price":451.7,"from":false}]},{"id":"creatina","name":"Creatina em Pó 100% Pure (300 g)","brand":"Nature's Prime","category":"Performance","desc":"Creatina monohidratada em pó, 300 g.","image":"assets/products/creatina.webp","fallback":"https://imageswscdn.wslojas.com.br/files/8790/produto-creatina-pura-300-gramas-1164.png","price":130,"oldPrice":169,"options":[{"label":"Oferta principal","price":130,"from":false}]},{"id":"omega3","name":"Ômega 3 (120 cápsulas)","brand":"Nature's Prime","category":"Vitaminas","desc":"Óleo de peixe; apresentação de 540 mg EPA e 360 mg DHA informada na vitrine.","image":"assets/products/omega3.webp","fallback":"","price":100,"oldPrice":139,"options":[{"label":"Oferta principal","price":100,"from":false}]},{"id":"superimune","name":"Super Imune (60 cápsulas)","brand":"Nature's Prime","category":"Vitaminas","desc":"Suplemento alimentar em cápsulas.","image":"assets/products/superimune.webp","fallback":"https://http2.mlstatic.com/D_NQ_NP_859310-MLB84911883382_052025-O.webp","price":95,"oldPrice":100,"options":[{"label":"Oferta principal","price":95,"from":false}]},{"id":"semente-abobora","name":"Óleo de Semente de Abóbora com Vitamina E","brand":"Nature's Prime","category":"Bem-estar","desc":"Suplemento de óleo de semente de abóbora com vitamina E.","image":"assets/products/semente-abobora.webp","fallback":"","price":109.9,"oldPrice":139.9,"options":[{"label":"Oferta principal","price":109.9,"from":false}]},{"id":"quero","name":"Quero+ (210 g)","brand":"Velmora","category":"Bem-estar","desc":"Pó para preparo de bebida com goma xantana e feno-grego.","image":"assets/products/quero.webp","fallback":"","price":209.9,"oldPrice":239,"options":[{"label":"Oferta principal","price":209.9,"from":false},{"label":"1 mês — oferta a partir de","price":146.93,"from":true},{"label":"3 meses","price":335.9,"from":false}]},{"id":"colageno-tipo2","name":"Colágeno Tipo II — Glucosamina, MSM e Condroitina","brand":"Nature's Prime","category":"Bem-estar","desc":"Suplemento alimentar com colágeno tipo II, glucosamina, MSM e condroitina.","image":"assets/products/colageno-tipo2.webp","fallback":"","price":90,"oldPrice":104.9,"options":[{"label":"Oferta principal","price":90,"from":false}]},{"id":"colageno-premium","name":"Colágeno Tipo II Premium","brand":"Nature's Prime","category":"Bem-estar","desc":"Suplemento alimentar da linha Colágeno Tipo II.","image":"assets/products/colageno-premium.webp","fallback":"","price":124,"oldPrice":144.9,"options":[{"label":"Oferta principal","price":124,"from":false}]},{"id":"ortocalcio","name":"Pomada Ortocálcio (150 g)","brand":"Nature's Prime","category":"Cuidados pessoais","desc":"Pomada para cuidados corporais.","image":"assets/products/ortocalcio.webp","fallback":"","price":29.9,"oldPrice":39.9,"options":[{"label":"Oferta principal","price":29.9,"from":false}]},{"id":"az-senior","name":"AZ Sênior 50+","brand":"Nature's Prime","category":"Vitaminas","desc":"Suplemento de vitaminas e minerais para maiores de 50 anos.","image":"assets/products/az-senior.webp","fallback":"","price":90,"oldPrice":110,"options":[{"label":"Oferta principal","price":90,"from":false}]},{"id":"az-mulher","name":"Super AZ Mulher (60 cápsulas)","brand":"Nature's Prime","category":"Vitaminas","desc":"Suplemento de vitaminas e minerais em cápsulas.","image":"assets/products/az-mulher.webp","fallback":"","price":100,"oldPrice":129.9,"options":[{"label":"Oferta principal","price":100,"from":false}]},{"id":"termo-drink","name":"Termo Drink (200 g)","brand":"Provera","category":"Bem-estar","desc":"Produto em pó para preparo de bebida, sabor limonada suíça.","image":"assets/products/termo-drink.webp","fallback":"","price":188.91,"oldPrice":null,"options":[{"label":"Oferta principal","price":188.91,"from":false}]},{"id":"az-homem","name":"AZ Masculino Completo (60 cápsulas)","brand":"Nature's Prime","category":"Vitaminas","desc":"Suplemento de vitaminas e minerais em cápsulas.","image":"assets/products/az-homem.webp","fallback":"","price":100,"oldPrice":129.9,"options":[{"label":"Oferta principal","price":100,"from":false}]},{"id":"clarize","name":"Clarize (60 ml)","brand":"Velmora","category":"Cuidados pessoais","desc":"Produto cosmético para cuidados com áreas sensíveis.","image":"assets/products/clarize.webp","fallback":"","price":209,"oldPrice":219,"options":[{"label":"Oferta principal","price":209,"from":false},{"label":"3 meses","price":301.5,"from":false}]},{"id":"calminol","name":"Calminol","brand":"Velmora","category":"Cuidados pessoais","desc":"Gel creme para massagem. Oferta de 1 mês.","image":"assets/products/calminol.webp","fallback":"","price":137.9,"oldPrice":null,"options":[{"label":"Oferta a partir de","price":137.9,"from":true}]},{"id":"celuglow","name":"Celuglow","brand":"Velmora","category":"Cuidados pessoais","desc":"Creme corporal. Oferta de 1 mês.","image":"assets/products/celuglow.webp","fallback":"","price":146.93,"oldPrice":null,"options":[{"label":"Oferta a partir de","price":146.93,"from":true}]},{"id":"combo-velmo","name":"Combo Velmo Black Drink — Morango + Tangerina","brand":"Velmora","category":"Bem-estar","desc":"Combo com uma unidade de cada sabor.","image":"assets/products/combo-velmo.webp","fallback":"","price":275.7,"oldPrice":null,"options":[{"label":"Oferta a partir de","price":275.7,"from":true}]},{"id":"creagym-morango","name":"CreaGym Morango","brand":"Velmora","category":"Performance","desc":"Suplemento com creatina monohidratada e magnésio bisglicinato. Oferta de 1 mês.","image":"assets/products/creagym-morango.webp","fallback":"","price":137.9,"oldPrice":null,"options":[{"label":"Oferta a partir de","price":137.9,"from":true}]},{"id":"creagym-tangerina","name":"CreaGym Tangerina","brand":"Velmora","category":"Performance","desc":"Suplemento com creatina monohidratada e magnésio bisglicinato. Oferta de 1 mês.","image":"assets/products/creagym-tangerina.webp","fallback":"","price":137.9,"oldPrice":null,"options":[{"label":"Oferta a partir de","price":137.9,"from":true}]},{"id":"gummy","name":"Creatina Gummy — Tutti-frutti","brand":"Velmora","category":"Performance","desc":"Creatina em gomas. Oferta de 1 mês.","image":"assets/products/gummy.webp","fallback":"https://http2.mlstatic.com/D_874375-MLB109547945134_042026-C.jpg","price":137.9,"oldPrice":null,"options":[{"label":"Oferta a partir de","price":137.9,"from":true}]},{"id":"msa-turbo","name":"MSA Turbo","brand":"Musa Select Academy","category":"Produtos digitais","desc":"Produto digital — Musa Select Academy.","image":"assets/products/msa-turbo.webp","fallback":"","price":397,"oldPrice":null,"options":[{"label":"Oferta principal","price":397,"from":false}]},{"id":"msa-turbo-2anos","name":"MSA Turbo — 2 anos de acesso","brand":"Musa Select Academy","category":"Produtos digitais","desc":"Produto digital com dois anos de acesso.","image":"assets/products/msa-turbo-2anos.webp","fallback":"","price":447,"oldPrice":null,"options":[{"label":"Oferta principal","price":447,"from":false}]},{"id":"skinfit","name":"Skin-Fit Maracujá","brand":"Velmora","category":"Beleza","desc":"Suplemento em pó solúvel. Oferta de 1 mês.","image":"assets/products/skinfit.webp","fallback":"","price":146.93,"oldPrice":null,"options":[{"label":"Oferta a partir de","price":146.93,"from":true}]},{"id":"velmo","name":"Velmo Black — Cápsulas","brand":"Velmora","category":"Bem-estar","desc":"Linha Velmo Black em cápsulas.","image":"assets/products/velmo.webp","fallback":"https://www.minhavitrine.pro/products/1a148e9a-41d0-4f07-9f49-036c775e3c06.png?dpl=dpl_BAPDVkX5ydqMKYgtiZeKzkWTj9TP","price":118.2,"oldPrice":null,"options":[{"label":"Oferta a partir de","price":118.2,"from":true}]}];
+    const categories = ["Todos","Performance","Bem-estar","Beleza","Vitaminas","Alimentação","Cuidados pessoais","Produtos digitais"];
+    const grid=document.getElementById("product-grid"), filters=document.getElementById("filters"), searchInput=document.getElementById("search-input");
+    const selected=new Map(), choices=new Map();
+    let activeCategory="Todos",lastFocus=null,toastTimer=null;
+    const money=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+    const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    const normalize=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+    const key=(id,i)=>id+":"+i;
+    const qty=()=>[...selected.values()].reduce((n,x)=>n+x.qty,0);
+    const subtotal=()=>[...selected.values()].reduce((n,x)=>n+x.qty*x.p.options[x.i].price,0);
+    const hasFrom=()=>[...selected.values()].some(x=>x.p.options[x.i].from);
+    const track=(eventName,details)=>{window.dataLayer=window.dataLayer||[];window.dataLayer.push(Object.assign({event:eventName},details||{}));};
+    function showToast(message){const el=document.getElementById("toast");el.textContent=message;el.classList.add("active");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("active"),2700);}
+    function renderFilters(){filters.innerHTML=categories.map(cat=>'<button class="filter" type="button" data-filter="'+esc(cat)+'" aria-pressed="'+(cat===activeCategory)+'">'+esc(cat)+'</button>').join("");}
+    function photo(p){return '<img src="'+esc(p.image)+'" data-fallback="'+esc(p.fallback)+'" alt="'+esc(p.name)+'" loading="lazy"">';}
+    document.addEventListener("error",e=>{const img=e.target;if(img.tagName!=="IMG"||!img.hasAttribute("data-fallback"))return;if(img.dataset.fallback){const next=img.dataset.fallback;img.dataset.fallback="";img.src=next;}else{img.hidden=true;img.parentElement.classList.add("image-unavailable");}},true);
+    function renderProducts(){
+      const q=normalize(searchInput.value.trim());
+      const visible=products.filter(p=>(activeCategory==="Todos"||p.category===activeCategory)&&normalize(p.name+" "+p.brand+" "+p.category).includes(q));
+      grid.innerHTML=visible.map(p=>{
+        const i=choices.get(p.id)||0,o=p.options[i],inCart=selected.get(key(p.id,i));
+        const options=p.options.length>1?'<label class="offer-label">Escolha a opção<select data-option="'+p.id+'">'+p.options.map((x,j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>'+esc(x.label)+' — '+money(x.price)+'</option>').join("")+'</select></label>':'';
+        return '<article class="product"><div class="product-image" style="--tone:#f3eee5"><span class="product-badge">'+esc(p.category)+'</span>'+photo(p)+'</div><div class="product-body"><p class="product-brand">'+esc(p.brand)+'</p><h3>'+esc(p.name)+'</h3><p class="product-description">'+esc(p.desc)+'</p>'+options+'<div class="product-prices">'+(i===0&&p.oldPrice?'<del>'+money(p.oldPrice)+'</del>':'')+'<span class="price-prefix">'+(o.from?'A partir de':'Preço de referência')+'</span><strong>'+money(o.price)+'</strong></div><div class="product-bottom"><button type="button" class="card-action" data-add="'+p.id+'">+ Adicionar'+(inCart?' ('+inCart.qty+')':'')+'</button><button type="button" class="buy-action" data-buy="'+p.id+'">Consultar no WhatsApp ↗</button></div></div></article>';
       }).join("");
+      document.getElementById("no-results").style.display=visible.length?"none":"block";
     }
-    function renderProducts() {
-      const query = normalize(searchInput.value.trim());
-      const visible = products.filter(function(p) {
-        return (activeCategory === "Todos" || p.category === activeCategory) &&
-          normalize(p.name + " " + p.brand + " " + p.category).includes(query);
-      });
-      grid.innerHTML = visible.map(function(p) {
-        const added = selected.has(p.id);
-        return '<article class="product">' +
-          '<div class="product-image" style="--tone:' + p.tone + '"><span class="product-badge">' + p.category + '</span>' +
-          '<img src="' + p.image + '" alt="Produto ' + p.name + ', ' + p.brand + '" loading="lazy" onerror="this.onerror=null;this.style.opacity=0;this.parentElement.classList.add(\'image-unavailable\')">' +
-          '</div><div class="product-body"><p class="product-brand">' + p.brand + '</p><h3>' + p.name + '</h3>' +
-          '<p class="product-description">' + p.desc + '</p><div class="product-bottom"><span class="price-label">Valor sob consulta</span>' +
-          '<button type="button" class="card-action ' + (added?'added':'') + '" data-add="' + p.id + '" aria-pressed="' + added + '">' +
-          (added ? '✓ Adicionado' : '+ Adicionar') + '</button></div></div></article>';
-      }).join("");
-      document.getElementById("no-results").style.display = visible.length ? "none" : "block";
+    function renderDrawer(){
+      const el=document.getElementById("drawer-items"),send=document.getElementById("send-selection");
+      send.disabled=!selected.size;send.style.opacity=selected.size?"1":".5";
+      if(!selected.size){el.innerHTML='<div class="drawer-empty"><strong>✳</strong>Seu carrinho está vazio.<br>Adicione produtos para montar sua consulta.</div>';document.getElementById("cart-total").textContent=money(0);return;}
+      el.innerHTML=[...selected].map(([k,{p,i,qty:q}])=>{const o=p.options[i];return '<div class="drawer-item"><div class="drawer-thumb">'+photo(p)+'</div><div class="cart-info"><b>'+esc(p.name)+'</b><span>'+esc(o.label)+' · '+money(o.price)+'</span><div class="qty-controls"><button type="button" data-minus="'+k+'" aria-label="Diminuir quantidade">−</button><strong>'+q+'</strong><button type="button" data-plus="'+k+'" aria-label="Aumentar quantidade">+</button></div></div><button type="button" data-remove="'+k+'">Remover</button></div>';}).join("");
+      document.getElementById("cart-total").textContent=(hasFrom()?"A partir de ":"")+money(subtotal());
     }
-    function updateCart() {
-      const count = document.getElementById("cart-count");
-      count.textContent = selected.size;
-      count.classList.toggle("active",selected.size>0);
-      renderProducts();
-      renderDrawer();
-    }
-    function showToast(message) {
-      const el = document.getElementById("toast");
-      el.textContent = message;
-      el.classList.add("active");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(function(){el.classList.remove("active")},2700);
-    }
-    function renderDrawer() {
-      const el = document.getElementById("drawer-items");
-      if (!selected.size) {
-        el.innerHTML = '<div class="drawer-empty"><strong>✳</strong>Sua seleção está vazia.<br>Adicione produtos para montar sua consulta.</div>';
-        document.getElementById("send-selection").disabled = true;
-        document.getElementById("send-selection").style.opacity = ".5";
-        return;
-      }
-      document.getElementById("send-selection").disabled = false;
-      document.getElementById("send-selection").style.opacity = "1";
-      el.innerHTML = products.filter(function(p){return selected.has(p.id)}).map(function(p){
-        return '<div class="drawer-item"><div class="drawer-thumb" style="--tone:' + p.tone + '"><img loading="lazy" src="' + p.image + '" alt=""></div>' +
-          '<div><b>' + p.name + '</b><span>' + p.brand + '</span></div><button type="button" data-remove="' + p.id + '" aria-label="Remover ' + p.name + '">Remover</button></div>';
-      }).join("");
-    }
-    function toggleProduct(id) {
-      const p=products.find(function(item){return item.id===id});
-      if(!p)return;
-      if(selected.has(id)){selected.delete(id);showToast("Produto removido da seleção");}
-      else{selected.add(id);showToast(p.name+" adicionado à sua seleção");}
-      updateCart();
-      track("provera_product_selection",{product_id:id,selection_count:selected.size});
-    }
-    function openDrawer() {
-      lastFocus = document.activeElement;
-      document.getElementById("overlay").classList.add("active");
-      document.getElementById("drawer").classList.add("active");
-      document.getElementById("drawer").setAttribute("aria-hidden","false");
-      document.body.classList.add("locked");
-      document.getElementById("close-drawer").focus();
-    }
-    function closeDrawer() {
-      document.getElementById("overlay").classList.remove("active");
-      document.getElementById("drawer").classList.remove("active");
-      document.getElementById("drawer").setAttribute("aria-hidden","true");
-      document.body.classList.remove("locked");
-      if(lastFocus && lastFocus.focus) lastFocus.focus();
-    }
-    function contactUrl(message) {
-      if (CONFIG.whatsappPhone && /^55\d{10,11}$/.test(CONFIG.whatsappPhone)) {
-        return "https://wa.me/" + CONFIG.whatsappPhone + "?text=" + encodeURIComponent(message);
-      }
-      return CONFIG.instagram;
-    }
-    function goContact(source,message) {
-      const hasWhatsapp=!!(CONFIG.whatsappPhone && /^55\d{10,11}$/.test(CONFIG.whatsappPhone));
-      track("provera_contact_click",{source:source,channel:hasWhatsapp?"whatsapp":"instagram",selected_items:selected.size});
-      if(!hasWhatsapp && source==="selection") {
-        // Sem um número verificado, deixa a mensagem pronta para copiar antes de abrir o Instagram.
-        if(navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(message).then(function(){
-            showToast("Seleção copiada. Cole a mensagem no Direct do Instagram.");
-          }).catch(function(){showToast("Envie sua seleção pelo Direct do Instagram.");});
-        }else{showToast("Envie sua seleção pelo Direct do Instagram.");}
-      }
-      window.open(contactUrl(message),"_blank","noopener,noreferrer");
-    }
-    document.addEventListener("click",function(e){
-      const filter=e.target.closest("[data-filter]");
-      if(filter){activeCategory=filter.dataset.filter;renderFilters();renderProducts();track("provera_catalog_filter",{category:activeCategory});return;}
-      const add=e.target.closest("[data-add]");
-      if(add){toggleProduct(add.dataset.add);return;}
-      const remove=e.target.closest("[data-remove]");
-      if(remove){toggleProduct(remove.dataset.remove);return;}
+    function updateCart(){const c=document.getElementById("cart-count");c.textContent=qty();c.classList.toggle("active",qty()>0);renderProducts();renderDrawer();}
+    function addProduct(id){const p=products.find(p=>p.id===id);if(!p)return;const i=choices.get(id)||0,k=key(id,i),item=selected.get(k);if(item)item.qty=Math.min(item.qty+1,99);else selected.set(k,{p,i,qty:1});updateCart();showToast(p.name+" adicionado ao carrinho");track("provera_product_selection",{product_id:id,quantity:qty()});}
+    function openDrawer(){lastFocus=document.activeElement;document.getElementById("overlay").classList.add("active");const d=document.getElementById("drawer");d.classList.add("active");d.setAttribute("aria-hidden","false");document.body.classList.add("locked");document.getElementById("close-drawer").focus();}
+    function closeDrawer(){document.getElementById("overlay").classList.remove("active");const d=document.getElementById("drawer");d.classList.remove("active");d.setAttribute("aria-hidden","true");document.body.classList.remove("locked");if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+    function contactUrl(message){return "https://wa.me/"+CONFIG.whatsappPhone+"?text="+encodeURIComponent(message);}
+    function goContact(source,message){track("provera_contact_click",{source,channel:"whatsapp",selected_items:qty()});window.open(contactUrl(message),"_blank","noopener,noreferrer");}
+    function messageFor(items,note="",name=""){const total=items.reduce((a,x)=>a+x.qty*x.p.options[x.i].price,0),from=items.some(x=>x.p.options[x.i].from);return "Olá, equipe Provera! "+(name?"Meu nome é "+name+". ":"")+"Vim pelo site e gostaria de fazer uma consulta sobre os seguintes produtos:\n\n"+items.map(({p,i,qty:q})=>{const o=p.options[i];return "• "+q+" × "+p.name+" ("+o.label+") — "+(o.from?"a partir de ":"")+money(q*o.price);}).join("\n")+"\n\nTotal de referência: "+(from?"a partir de ":"")+money(total)+(note?"\nObservação: "+note:"")+"\n\nPodem confirmar os valores, disponibilidade, pagamento e entrega? Obrigado!";}
+    document.addEventListener("change",e=>{const el=e.target.closest("[data-option]");if(el){choices.set(el.dataset.option,Number(el.value));renderProducts();}});
+    document.addEventListener("click",e=>{
+      const filter=e.target.closest("[data-filter]");if(filter){activeCategory=filter.dataset.filter;renderFilters();renderProducts();return;}
+      const add=e.target.closest("[data-add]");if(add){addProduct(add.dataset.add);return;}
+      const buy=e.target.closest("[data-buy]");if(buy){const p=products.find(x=>x.id===buy.dataset.buy);if(p)goContact("product",messageFor([{p,i:choices.get(p.id)||0,qty:1}]));return;}
+      const remove=e.target.closest("[data-remove]");if(remove){selected.delete(remove.dataset.remove);updateCart();return;}
+      const plus=e.target.closest("[data-plus]"),minus=e.target.closest("[data-minus]");if(plus||minus){const k=plus?plus.dataset.plus:minus.dataset.minus,x=selected.get(k);if(x){x.qty=Math.min(99,x.qty+(plus?1:-1));if(x.qty<=0)selected.delete(k);updateCart();}}
     });
     searchInput.addEventListener("input",renderProducts);
     document.getElementById("open-cart").addEventListener("click",openDrawer);
     document.getElementById("close-drawer").addEventListener("click",closeDrawer);
     document.getElementById("overlay").addEventListener("click",closeDrawer);
-    document.addEventListener("keydown",function(e){
-      if(e.key==="Escape"&&document.getElementById("drawer").classList.contains("active"))closeDrawer();
-      if(e.key==="Tab"&&document.getElementById("drawer").classList.contains("active")){
-        const nodes=Array.from(document.getElementById("drawer").querySelectorAll("button:not([disabled]),textarea"));
-        if(!nodes.length)return;
-        if(e.shiftKey && document.activeElement===nodes[0]){e.preventDefault();nodes[nodes.length-1].focus();}
-        else if(!e.shiftKey && document.activeElement===nodes[nodes.length-1]){e.preventDefault();nodes[0].focus();}
-      }
-    });
-    document.getElementById("send-selection").addEventListener("click",function(){
-      const lines=products.filter(function(p){return selected.has(p.id)}).map(function(p){return "• "+p.name+" — "+p.brand});
-      const note=document.getElementById("cart-note").value.trim();
-      const message="Olá! Vi os produtos no site da Provera Produtos Naturais e gostaria de consultar valores e disponibilidade:\n\n"+lines.join("\n")+(note?"\n\nObservação: "+note:"")+"\n\nPodem me ajudar?";
-      goContact("selection",message);
-    });
-    document.getElementById("floating-contact").addEventListener("click",function(){
-      goContact("floating","Olá! Conheci a Provera pelo site e gostaria de informações sobre os produtos.");
-    });
-    ["header-contact","bottom-contact","footer-phone"].forEach(function(id){
-      const link=document.getElementById(id);
-      link.href=contactUrl("Olá! Vim pelo site da Provera e gostaria de atendimento.");
-      if(CONFIG.whatsappPhone && /^55\d{10,11}$/.test(CONFIG.whatsappPhone)){
-        if(id==="footer-phone")link.textContent="Atendimento por WhatsApp ↗";
-      }
-      link.addEventListener("click",function(){track("provera_contact_click",{source:id,channel:CONFIG.whatsappPhone?"whatsapp":"instagram"})});
-    });
-    const menuBtn=document.getElementById("menu-btn");
-    menuBtn.addEventListener("click",function(){
-      const isOpen=document.getElementById("mobile-panel").classList.toggle("active");
-      menuBtn.setAttribute("aria-expanded",String(isOpen));
-      menuBtn.setAttribute("aria-label",isOpen?"Fechar menu":"Abrir menu");
-    });
-    document.getElementById("mobile-panel").addEventListener("click",function(e){
-      if(e.target.tagName==="A"){this.classList.remove("active");menuBtn.setAttribute("aria-expanded","false");}
-    });
+    document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.getElementById("drawer").classList.contains("active"))closeDrawer();if(e.key==="Tab"&&document.getElementById("drawer").classList.contains("active")){const nodes=[...document.getElementById("drawer").querySelectorAll("button:not([disabled]),textarea,input")];if(e.shiftKey&&document.activeElement===nodes[0]){e.preventDefault();nodes.at(-1).focus();}else if(!e.shiftKey&&document.activeElement===nodes.at(-1)){e.preventDefault();nodes[0].focus();}}});
+    document.getElementById("send-selection").addEventListener("click",()=>{if(selected.size)goContact("selection",messageFor([...selected.values()],document.getElementById("cart-note").value.trim(),document.getElementById("cart-name").value.trim()));});
+    document.getElementById("floating-contact").addEventListener("click",()=>goContact("floating","Olá! Conheci a Provera pelo site e gostaria de informações sobre os produtos."));
+    ["header-contact","bottom-contact","footer-phone"].forEach(id=>{const link=document.getElementById(id);link.href=contactUrl("Olá! Vim pelo site da Provera e gostaria de atendimento.");link.addEventListener("click",()=>track("provera_contact_click",{source:id,channel:"whatsapp"}));});
+    const menuBtn=document.getElementById("menu-btn");menuBtn.addEventListener("click",()=>{const open=document.getElementById("mobile-panel").classList.toggle("active");menuBtn.setAttribute("aria-expanded",String(open));menuBtn.setAttribute("aria-label",open?"Fechar menu":"Abrir menu");});
+    document.getElementById("mobile-panel").addEventListener("click",e=>{if(e.target.tagName==="A"){e.currentTarget.classList.remove("active");menuBtn.setAttribute("aria-expanded","false");}});
     document.getElementById("year").textContent=new Date().getFullYear();
     renderFilters();renderProducts();renderDrawer();
 
-  </script>
+</script>
 </body>
 </html>
