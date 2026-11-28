@@ -431,7 +431,7 @@
     const track=(eventName,details)=>{window.dataLayer=window.dataLayer||[];window.dataLayer.push(Object.assign({event:eventName},details||{}));};
     function showToast(message){const el=document.getElementById("toast");el.textContent=message;el.classList.add("active");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("active"),2700);}
     function renderFilters(){filters.innerHTML=categories.map(cat=>'<button class="filter" type="button" data-filter="'+esc(cat)+'" aria-pressed="'+(cat===activeCategory)+'">'+esc(cat)+'</button>').join("");}
-    function photo(p){return '<img src="'+esc(p.image)+'" data-fallback="'+esc(p.fallback)+'" alt="'+esc(p.name)+'" loading="lazy"">';}
+    function photo(p){return '<img src="'+esc(p.image)+'" data-fallback="'+esc(p.fallback)+'" alt="'+esc(p.name)+'" loading="lazy">';}
     document.addEventListener("error",e=>{const img=e.target;if(img.tagName!=="IMG"||!img.hasAttribute("data-fallback"))return;if(img.dataset.fallback){const next=img.dataset.fallback;img.dataset.fallback="";img.src=next;}else{img.hidden=true;img.parentElement.classList.add("image-unavailable");}},true);
     function renderProducts(){
       const q=normalize(searchInput.value.trim());
